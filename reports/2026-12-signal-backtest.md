@@ -6,10 +6,10 @@
 
 | Item | Value |
 |---|---|
-| Generated | `2026-12-07T07:32:33Z` |
+| Generated | `2026-12-14T07:32:41Z` |
 | Sample start | 2024-01-01 |
-| Symbols | 7,644 |
-| Daily bars | 4,373,605 |
+| Symbols | 7,682 |
+| Daily bars | 4,424,321 |
 | Horizons | 5d, 10d, 20d |
 
 ## Results
@@ -18,40 +18,40 @@
 
 | Signal | Occurrences | Win rate | Median | Trimmed mean | P25 | P75 |
 |---|---:|---:|---:|---:|---:|---:|
-| RSI oversold recovery | 53,719 | 49.0% | +0.00% | -0.06% | -3.41% | +3.21% |
-| RSI overbought reversal | 66,898 | 50.1% | +0.02% | -0.13% | -2.69% | +2.36% |
-| MACD golden cross | 167,379 | 49.1% | +0.00% | -0.11% | -2.75% | +2.51% |
-| MACD death cross | 167,156 | 51.8% | +0.12% | +0.16% | -2.50% | +2.65% |
-| MA20/MA60 golden cross | 36,448 | 45.9% | -0.12% | -0.52% | -3.12% | +2.11% |
-| MA20/MA60 death cross | 37,824 | 49.5% | +0.00% | +0.10% | -2.64% | +2.77% |
-| Combined bullish setup | 9,081 | 50.6% | +0.07% | +0.07% | -2.94% | +3.13% |
-| Combined bearish setup | 9,824 | 54.0% | +0.26% | +0.33% | -2.02% | +2.48% |
+| RSI oversold recovery | 54,335 | 48.9% | +0.00% | -0.09% | -3.45% | +3.21% |
+| RSI overbought reversal | 67,492 | 50.1% | +0.02% | -0.14% | -2.71% | +2.36% |
+| MACD golden cross | 170,139 | 48.9% | +0.00% | -0.14% | -2.80% | +2.50% |
+| MACD death cross | 168,733 | 51.8% | +0.11% | +0.15% | -2.52% | +2.65% |
+| MA20/MA60 golden cross | 36,807 | 45.8% | -0.13% | -0.55% | -3.15% | +2.11% |
+| MA20/MA60 death cross | 38,209 | 49.4% | +0.00% | +0.10% | -2.66% | +2.77% |
+| Combined bullish setup | 9,256 | 50.3% | +0.04% | +0.03% | -3.02% | +3.11% |
+| Combined bearish setup | 9,918 | 53.9% | +0.25% | +0.33% | -2.03% | +2.48% |
 
 ### 10 trading-day horizon
 
 | Signal | Occurrences | Win rate | Median | Trimmed mean | P25 | P75 |
 |---|---:|---:|---:|---:|---:|---:|
-| RSI oversold recovery | 52,224 | 52.5% | +0.32% | +0.37% | -4.38% | +4.91% |
-| RSI overbought reversal | 66,661 | 52.0% | +0.17% | +0.01% | -3.85% | +3.49% |
-| MACD golden cross | 165,533 | 49.2% | +0.00% | -0.16% | -4.03% | +3.58% |
-| MACD death cross | 166,122 | 52.5% | +0.22% | +0.28% | -3.71% | +3.80% |
-| MA20/MA60 golden cross | 36,210 | 46.7% | -0.14% | -0.56% | -4.43% | +3.22% |
-| MA20/MA60 death cross | 37,450 | 50.4% | +0.06% | +0.27% | -3.84% | +4.13% |
-| Combined bullish setup | 8,962 | 51.1% | +0.12% | -0.06% | -4.54% | +4.30% |
-| Combined bearish setup | 9,797 | 53.6% | +0.30% | +0.41% | -3.17% | +3.55% |
+| RSI oversold recovery | 53,771 | 52.4% | +0.32% | +0.38% | -4.42% | +4.93% |
+| RSI overbought reversal | 67,175 | 51.9% | +0.17% | +0.01% | -3.86% | +3.50% |
+| MACD golden cross | 167,884 | 49.1% | +0.00% | -0.17% | -4.08% | +3.58% |
+| MACD death cross | 167,783 | 52.6% | +0.23% | +0.30% | -3.71% | +3.84% |
+| MA20/MA60 golden cross | 36,587 | 46.7% | -0.14% | -0.58% | -4.44% | +3.23% |
+| MA20/MA60 death cross | 37,886 | 50.4% | +0.06% | +0.27% | -3.87% | +4.15% |
+| Combined bullish setup | 9,105 | 50.9% | +0.11% | -0.08% | -4.57% | +4.30% |
+| Combined bearish setup | 9,851 | 53.6% | +0.31% | +0.43% | -3.17% | +3.57% |
 
 ### 20 trading-day horizon
 
 | Signal | Occurrences | Win rate | Median | Trimmed mean | P25 | P75 |
 |---|---:|---:|---:|---:|---:|---:|
-| RSI oversold recovery | 50,665 | 52.5% | +0.50% | +0.56% | -6.97% | +6.99% |
-| RSI overbought reversal | 65,745 | 51.9% | +0.25% | -0.02% | -5.78% | +4.96% |
-| MACD golden cross | 163,129 | 49.6% | +0.00% | -0.14% | -6.20% | +5.09% |
-| MACD death cross | 162,408 | 52.9% | +0.35% | +0.61% | -5.34% | +5.45% |
-| MA20/MA60 golden cross | 35,430 | 47.8% | -0.13% | -0.47% | -6.58% | +4.78% |
-| MA20/MA60 death cross | 36,743 | 51.0% | +0.14% | +0.43% | -5.90% | +5.91% |
-| Combined bullish setup | 8,797 | 48.2% | -0.12% | -0.56% | -7.08% | +5.52% |
-| Combined bearish setup | 9,627 | 53.2% | +0.40% | +0.32% | -4.77% | +4.85% |
+| RSI oversold recovery | 51,695 | 52.2% | +0.43% | +0.44% | -7.14% | +6.95% |
+| RSI overbought reversal | 66,530 | 51.9% | +0.24% | -0.05% | -5.81% | +4.95% |
+| MACD golden cross | 165,061 | 49.5% | +0.00% | -0.20% | -6.30% | +5.07% |
+| MACD death cross | 164,140 | 52.8% | +0.34% | +0.58% | -5.39% | +5.44% |
+| MA20/MA60 golden cross | 35,989 | 47.5% | -0.17% | -0.52% | -6.67% | +4.76% |
+| MA20/MA60 death cross | 37,146 | 50.9% | +0.12% | +0.41% | -5.94% | +5.91% |
+| Combined bullish setup | 8,932 | 47.8% | -0.18% | -0.68% | -7.22% | +5.45% |
+| Combined bearish setup | 9,707 | 53.2% | +0.39% | +0.30% | -4.81% | +4.85% |
 
 ## How to read this
 
